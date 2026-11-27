@@ -31,9 +31,9 @@ jobs:
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
     - name: Welcome
       run: pip install -U selenium
+
+    - name: Pytest
+      run: pip install pytest
+
     - name: test_it
       run: pytest Login_t.py
-
-    - name: Test with pytest
-      run: |
-        pytest
