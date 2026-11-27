@@ -14,7 +14,7 @@ def runit():
     # Disable GPU, no graphics card in headless environments
     options.add_argument("--disable-gpu")
 
-    driver = webdriver.Chrome()
+    driver = webdriver.Chrome(options=options)
     driver.get("https://www.saucedemo.com/")
     yield driver
     driver.quit()
