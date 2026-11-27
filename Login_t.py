@@ -1,9 +1,10 @@
 import pytest
 from selenium.webdriver.common.by import By
+from conftest import *
 
 
 
-@pytest.mark.usefixtures("runit")
+@pytest.mark.usefixtures("conftest.runit")
 class Testit:
     @pytest.mark.parametrize("user_name,password",[("standard_user","secret_sauce"),
                                                     ("locked_out_user","secret_sauce"),
