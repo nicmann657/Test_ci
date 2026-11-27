@@ -1,0 +1,16 @@
+name: Testing
+
+on:
+  push:
+    branches:[main]
+
+jobs:
+  test:
+    runs-on: [ubuntu-latest]
+
+    steps:
+      - uses:actions/checkout@v2
+
+      - name: install
+      - run:pip install -U selenium
+      - pytest Login_t.py
