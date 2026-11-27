@@ -4,7 +4,7 @@ from conftest import *
 
 
 
-@pytest.mark.usefixtures("conftest.runit")
+@pytest.mark.usefixtures("runit")
 class Testit:
     @pytest.mark.parametrize("user_name,password",[("standard_user","secret_sauce"),
                                                     ("locked_out_user","secret_sauce"),
